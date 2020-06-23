@@ -1,1 +1,3 @@
-Welcome to the aiocheck wiki!3
+# aiocheck Wiki
+
+### [Install](Install.md)
