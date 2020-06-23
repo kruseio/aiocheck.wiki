@@ -1,4 +1,4 @@
-### [<- Back](home.md)
+### [<- Back](Home)
 # Install
 ### Using pip
 ```
