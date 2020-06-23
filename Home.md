@@ -1,3 +1,3 @@
 # aiocheck Wiki
 
-### [Install](Test.md)
+### [Install](install.md)
